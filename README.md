@@ -9,9 +9,15 @@ Built with React 19, Vite, plain CSS and FontAwesome icons. Tests use Vitest and
 - `npm test` runs the smoke tests once (`npm run test:watch` for watch mode)
 - `npm run build` creates the production build in `dist/`
 - `npm run preview` serves the production build locally
-- `npm run deploy` builds and publishes `dist/` to GitHub Pages
+## Hosting (free, GitHub Pages)
 
-The `base` path in `vite.config.js` must match the GitHub Pages repository name.
+Every push to `main` runs `.github/workflows/deploy.yml`, which installs, tests, builds and
+publishes the site to https://harshithachaiah.github.io/Harshith-A-G-Portfolio/.
+
+One-time setup: repo **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+
+The `base` path in `vite.config.js` must match the repository name.
+`npm run deploy` (the `gh-pages` branch method) still works as a manual fallback.
 
 ## Structure
 
